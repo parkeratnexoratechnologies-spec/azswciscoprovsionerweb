@@ -1,4 +1,4 @@
-# CSP Cisco Web Provisioning Server
+# AZSW Cisco Web Provisioning Server
 
 A web provisioning server that lets you configure Cisco 7800 and 8800 Series phones running Enterprise Firmware for use with third-party SIP servers.
 
