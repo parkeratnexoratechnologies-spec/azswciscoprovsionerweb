@@ -56,3 +56,7 @@ Example: Start at `07:00`, remain active for `16:00`, with an idle interval of `
 ## Project
 
 GitHub repository: [AZSW Cisco Provisioning Web](https://github.com/parkeratnexoratechnologies-spec/azswciscoprovsionerweb)
+
+---
+
+**Copyright © DevxMrParkerVE @ AZSW Technologies. All rights reserved.**
